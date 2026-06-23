@@ -1,4 +1,5 @@
 import { MenuItem, Review, GalleryItem } from "./types";
+import { IMAGES } from "./assets";
 
 export const MENU_ITEMS: MenuItem[] = [
   {
@@ -7,7 +8,7 @@ export const MENU_ITEMS: MenuItem[] = [
     subtitle: "The Heritage Clay Blend",
     description: "Our signature cardamom and organic ginger infusement, simmered slowly and poured into rustic, hand-thrown clay kulhads. The contact with baking-hot clay imparts a earthy fragrance of Punjab's soil.",
     category: "chai",
-    image: "/src/assets/images/kulhad_chai_1782205349116.jpg",
+    image: IMAGES.kulhadChai,
     durationString: "Simmered 45 Mins • 110 Calories",
     tags: ["Earthy", "Signature", "Ginger-Infused"]
   },
@@ -17,7 +18,7 @@ export const MENU_ITEMS: MenuItem[] = [
     subtitle: "Dark Velvet Craft",
     description: "Crafted with medium-roasted Arabica beans sourced directly from Chikmagalur. Expressed through brass filters or steam espresso, giving a dense, velvet foam layered with fine dark chocolate and hazelnut undertones.",
     category: "coffee",
-    image: "/src/assets/images/luxury_coffee_1782205406989.jpg",
+    image: IMAGES.luxuryCoffee,
     durationString: "Double Shot Espresso • 180 Calories",
     tags: ["Chikmagalur Arabica", "Brass-Filtered", "Craft Cream"]
   },
@@ -27,7 +28,7 @@ export const MENU_ITEMS: MenuItem[] = [
     subtitle: "The King Punjabi Burger",
     description: "A colossal, juicy paneer-tikka or slow-cooked roasted spice patty, layered with smoked mint sauce, caramelized onions, and home-churned white butter on a wood-fired sourdough bun.",
     category: "burgers",
-    image: "/src/assets/images/gourmet_burger_1782205385085.jpg",
+    image: IMAGES.gourmetBurger,
     durationString: "Flame-Grilled • 420 Calories",
     tags: ["Paneer Tikka", "Fired Sourdough", "Mint Chutney"]
   },
@@ -104,31 +105,31 @@ export const REVIEWS: Review[] = [
 export const GALLERY: GalleryItem[] = [
   {
     id: "gallery_1",
-    image: "/src/assets/images/cafe_storefront_1782206924346.jpg",
+    image: IMAGES.cafeStorefront,
     title: "Our Grand Bathinda Storefront",
     category: "Storefront"
   },
   {
     id: "gallery_2",
-    image: "/src/assets/images/kulhad_chai_1782205349116.jpg",
+    image: IMAGES.kulhadChai,
     title: "Hands Sculpting Warm Clay Chai",
     category: "Heritage"
   },
   {
     id: "gallery_3",
-    image: "/src/assets/images/cafe_friends_1782205369285.jpg",
+    image: IMAGES.cafeFriends,
     title: "Laughter Enveloped in Golden Steam",
     category: "Friends"
   },
   {
     id: "gallery_4",
-    image: "/src/assets/images/gourmet_burger_1782205385085.jpg",
+    image: IMAGES.gourmetBurger,
     title: "Sourdough Crusted Tikka Fusion Burger",
     category: "Gastronomy"
   },
   {
     id: "gallery_5",
-    image: "/src/assets/images/luxury_coffee_1782205406989.jpg",
+    image: IMAGES.luxuryCoffee,
     title: "The Chikmagalur Craft Roast",
     category: "Coffee-Brew"
   },

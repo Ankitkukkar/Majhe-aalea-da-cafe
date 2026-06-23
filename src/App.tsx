@@ -15,6 +15,7 @@ import Reviews from "./components/Reviews";
 import Gallery from "./components/Gallery";
 import Contact from "./components/Contact";
 import SteamEffect from "./components/SteamEffect";
+import { IMAGES } from "./assets";
 
 export default function App() {
   const [introComplete, setIntroComplete] = useState<boolean>(false);
@@ -128,7 +129,7 @@ export default function App() {
               {/* Image background with deep fade */}
               <div className="absolute inset-0 z-[-1] opacity-45">
                 <img
-                  src="/src/assets/images/cafe_storefront_1782206924346.jpg"
+                  src={IMAGES.cafeStorefront}
                   alt="Majhe Aalea Da Cafe"
                   className="w-full h-full object-cover grayscale-[20%]"
                   referrerPolicy="no-referrer"

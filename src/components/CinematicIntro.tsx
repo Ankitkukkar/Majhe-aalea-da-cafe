@@ -2,6 +2,7 @@ import React, { useEffect, useState, useRef } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Play, SkipForward, Flame, Sparkles } from "lucide-react";
 import SteamEffect from "./SteamEffect";
+import { IMAGES } from "../assets";
 
 interface CinematicIntroProps {
   onIntroComplete: () => void;
@@ -29,7 +30,7 @@ export default function CinematicIntro({
       heading: "A rainy sanctuary in Punjab.",
       description: "Glowing windows reflected in wet asphalt, standard cinematic time, coffee-brown smoke swirling slowly.",
       quote: "The night is young, the air is cold...",
-      image: "/src/assets/images/cafe_storefront_1782206924346.jpg",
+      image: IMAGES.cafeStorefront,
       duration: 6000,
     },
     {
@@ -38,7 +39,7 @@ export default function CinematicIntro({
       heading: "Earthy Masala Pour.",
       description: "Steaming spiced tea descending into hand-sculpted earthenware. Splashes glistening in amber backing light.",
       quote: "Punjab-infused cardamom waves swirling gracefully.",
-      image: "/src/assets/images/kulhad_chai_1782205349116.jpg",
+      image: IMAGES.kulhadChai,
       duration: 6000,
     },
     {
@@ -47,7 +48,7 @@ export default function CinematicIntro({
       heading: "Where memories are sculpted.",
       description: "Smiles and deep laughter rising over plates of fresh fusion flavors. Steam, warmth, and lifelong stories.",
       quote: "A sip of chai, an hour of laughter.",
-      image: "/src/assets/images/cafe_friends_1782205369285.jpg",
+      image: IMAGES.cafeFriends,
       duration: 6000,
     },
     {
@@ -178,7 +179,7 @@ export default function CinematicIntro({
             <div className="absolute inset-0 w-full h-full z-0 opacity-50">
               <div className="absolute inset-0 bg-gradient-to-t from-black via-[#0a0806]/85 to-black z-10" />
               <img
-                src="/src/assets/images/cafe_storefront_1782206924346.jpg"
+                src={IMAGES.cafeStorefront}
                 alt="Majhe Aalea Da Cafe"
                 className="w-full h-full object-cover select-none scale-105"
                 referrerPolicy="no-referrer"

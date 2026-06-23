@@ -2,6 +2,7 @@ import React from "react";
 import { motion } from "motion/react";
 import { Quote, ShieldAlert, Award } from "lucide-react";
 import SteamEffect from "./SteamEffect";
+import { IMAGES } from "../assets";
 
 export default function BrandStory() {
   return (
@@ -28,10 +29,10 @@ export default function BrandStory() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 1.2 }}
-              className="overflow-hidden aspect-[4/5] rounded-none"
+               className="overflow-hidden aspect-[4/5] rounded-none"
             >
               <img
-                src="/src/assets/images/cafe_friends_1782205369285.jpg"
+                src={IMAGES.cafeFriends}
                 alt="Friends laughing at Majhe Aalea Da Cafe"
                 className="w-full h-full object-cover grayscale-[15%] group-hover:scale-105 transition-transform duration-1000"
                 referrerPolicy="no-referrer"
