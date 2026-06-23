@@ -1,0 +1,6 @@
+{
+  "name": "Majhe Aalea Da Cafe",
+  "description": "An ultra-premium cinematic website experience for Majhe Aalea Da Cafe in Bathinda, Punjab, bringing memories, chai and Punjabi warmth to life with Netflix-style cinematic storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
